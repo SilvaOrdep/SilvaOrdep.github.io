@@ -7,5 +7,11 @@
   "nav.experiencia": "experiência",
   "nav.formacao": "formação",
   "nav.sobre": "sobre",
-  "nav.contato": "contato"
+  "nav.contato": "contato",
+  "home.tagline": "dev back-end // java · spring · .net · chatbots",
+  "home.sr": "Sala interativa: escolha um objeto para navegar",
+  "home.speech.1": "oi, sou o Pedro. back-end, café e Linux.",
+  "home.speech.2": "clica nas coisas. cada uma é uma página.",
+  "home.speech.3": "dica: aperte ` e digite help.",
+  "home.speech.4": "APIs, chatbots e muito Spring Boot."
 }

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pedro Silva — back-end dev</title>
+<meta name="description" content="Portfólio de Pedro Silva: back-end, Java, Spring Boot, .NET e chatbots.">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/window.css">
+<link rel="stylesheet" href="css/crt.css">
+<link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+<header class="top">
+  <div>
+    <h1>PEDRO SILVA<span class="cursor" aria-hidden="true">_</span></h1>
+    <p class="tagline" data-i18n="home.tagline">back-end dev</p>
+  </div>
+  <div class="tools">
+    <button class="pill" data-action="theme" data-i18n="ui.theme">tema</button>
+    <button class="pill" data-action="lang" data-i18n="ui.lang">EN</button>
+  </div>
+</header>
+
+<main>
+  <h2 class="sr-only" data-i18n="home.sr">Sala interativa: escolha um objeto para navegar</h2>
+  <div class="scene">
+    <div class="hero glitch">
+      <img class="torn" src="img/foto.webp" srcset="img/foto-sm.webp 400w, img/foto.webp 900w" sizes="(max-width: 700px) 60vw, 30vw" width="900" height="900" alt="Retrato de Pedro Silva em colagem de papel rasgado, com chifres">
+    </div>
+    <p class="speech" id="speech" aria-live="off" data-i18n="home.speech.1">oi.</p>
+
+    <a class="obj" data-page="rack"       href="pages/stacks.html"      style="left:5%;  top:8%;  width:12%"><img src="img/obj/rack.svg"     alt=""><span data-i18n="nav.stacks">stacks</span></a>
+    <a class="obj" data-page="notebook"   href="pages/projetos.html"    style="left:6%;  top:40%; width:17%"><img src="img/obj/notebook.svg" alt=""><span data-i18n="nav.projetos">projetos</span></a>
+    <a class="obj" data-page="cracha"     href="pages/experiencia.html" style="left:20%; top:12%; width:9%"><img src="img/obj/cracha.svg"   alt=""><span data-i18n="nav.experiencia">experiência</span></a>
+    <a class="obj" data-page="diploma"    href="pages/formacao.html"    style="left:80%; top:6%;  width:13%"><img src="img/obj/diploma.svg"  alt=""><span data-i18n="nav.formacao">formação</span></a>
+    <a class="obj" data-page="faixa"      href="pages/sobre.html"       style="left:77%; top:44%; width:16%"><img src="img/obj/faixa.svg"    alt=""><span data-i18n="nav.sobre">sobre</span></a>
+    <a class="obj" data-page="pager"      href="pages/contato.html"     style="left:70%; top:72%; width:9%"><img src="img/obj/pager.svg"    alt=""><span data-i18n="nav.contato">contato</span></a>
+  </div>
+</main>
+
+<script type="module" src="js/home.js"></script>
+</body>
+</html>
