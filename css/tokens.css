@@ -7,6 +7,8 @@
   --gray: #8d8d8d;
   --paper: #efe9dc;
   --ink: #0a1a3a;
+  --navy: #0a1a3a;
+  --edge: #0a1a3a;
   --bg: #efe9dc;
   --surface: #f8f4ea;
   --line: #0a1a3a;
@@ -26,6 +28,7 @@
   --surface: #0a1432;
   --ink: #d9e4ff;
   --line: #3b6cff;
+  --edge: #3b6cff;
   --accent: #ff4a2e;
   --link: #6fa0ff;
   --title-from: #12307a;

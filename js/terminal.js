@@ -16,6 +16,15 @@ export function runCommand(input, t) {
   }
 }
 
+// Atalhos que abrem o terminal: t, / ou crase (no ABNT a crase é "tecla morta"). Ignora campos de texto e Ctrl/Meta/Alt.
+export function isTerminalKey(e) {
+  if (e.ctrlKey || e.metaKey || e.altKey) return false;
+  const tag = String(e.target?.tagName || '').toUpperCase();
+  if (tag === 'INPUT' || tag === 'TEXTAREA' || e.target?.isContentEditable) return false;
+  if (e.key === 'Dead' && e.code === 'Backquote') return true;
+  return ['t', 'T', '/', '`'].includes(e.key);
+}
+
 export function initTerminal(getT) {
   const box = document.getElementById('term');
   const out = document.getElementById('term-out');
@@ -38,11 +47,12 @@ export function initTerminal(getT) {
   });
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') close();
-    if (e.key === '`' && document.activeElement !== input) { e.preventDefault(); box.hidden ? open() : close(); }
+    else if (isTerminalKey(e)) { e.preventDefault(); box.hidden ? open() : close(); }
   });
   document.querySelector('[data-page="notebook"]')?.addEventListener('click', (e) => {
     if (e.shiftKey) { e.preventDefault(); open(); }
   });
   box.querySelector('[data-close]')?.addEventListener('click', close);
+  document.getElementById('term-open')?.addEventListener('click', () => (box.hidden ? open() : close()));
   return { open, close };
 }

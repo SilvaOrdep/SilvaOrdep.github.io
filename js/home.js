@@ -1,6 +1,6 @@
 import { initCore } from './core.js';
 import { initTerminal } from './terminal.js';
-import { createPlayer } from './chiptune.js';
+import { initJukebox } from './jukebox.js';
 import { boot } from './boot.js';
 
 const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -18,21 +18,18 @@ export function startSpeech(lines, intervalMs = 5000) {
   return () => clearInterval(timer);
 }
 
+const LOGOS = ['java', 'spring', 'csharp', 'dotnet', 'node', 'typescript', 'javascript', 'python', 'html5', 'css3', 'postgresql', 'mysql', 'mongodb', 'sqlite', 'docker', 'git', 'linux', 'github', 'aws', 'claude', 'zenvia'];
+const track = document.querySelector('.ticker__track');
+if (track) {
+  const item = (n) => `<li><img src="img/logo/${n}.png" alt="" width="32" height="32"><span>${n}</span></li>`;
+  const html = LOGOS.map(item).join('');
+  track.innerHTML = html + html; // duas cópias = loop contínuo
+}
+
 const state = await initCore('');
 const lines = () => [1, 2, 3, 4].map((n) => state.t(`home.speech.${n}`));
 startSpeech(lines());
 document.addEventListener('pf:lang', () => startSpeech(lines()));
-
 initTerminal(() => state.t);
+initJukebox(() => state.t);
 boot(() => state.t);
-
-const player = createPlayer();
-const playBtn = document.getElementById('play');
-const playerBox = document.getElementById('player');
-const label = () => { playBtn.textContent = state.t(player.isPlaying() ? 'player.pause' : 'player.play'); };
-playBtn?.addEventListener('click', async () => {
-  await player.toggle();
-  playerBox.classList.toggle('on', player.isPlaying());
-  label();
-});
-document.addEventListener('pf:lang', label);

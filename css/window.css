@@ -62,3 +62,9 @@
   .page { padding: 8px; }
   .win__body { padding: 14px 12px 20px; }
 }
+
+/* logos pixelados nas tags e botões */
+.tag { display: inline-flex; align-items: center; gap: 6px; }
+.tag img, .pill img { width: 20px; height: 20px; image-rendering: pixelated; flex: none; }
+.pill img { margin-right: 8px; vertical-align: -5px; }
+.pill:has(img) { display: inline-flex; align-items: center; }

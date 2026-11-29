@@ -1,17 +1,3 @@
-.dock { display: grid; grid-template-columns: 2fr 1fr; gap: 16px; width: min(96%, 1100px); margin: 18px auto 32px; }
-.dock .win { max-width: none; }
-.dock .win__body { min-height: 0; padding: 14px 16px 16px; }
-.dock .win__title { font-size: 10px; }
-.updates { list-style: none; margin: 0; padding: 0; max-height: 9.5em; overflow: auto; }
-.updates li { display: flex; gap: 12px; padding: 3px 0; border-bottom: 1px dashed color-mix(in srgb, var(--line) 40%, transparent); }
-.updates time { color: var(--accent); flex: none; }
-.player { display: flex; flex-direction: column; gap: 10px; align-items: flex-start; }
-.eq { display: flex; gap: 3px; align-items: flex-end; height: 22px; }
-.eq i { width: 6px; height: 4px; background: var(--accent); }
-.player.on .eq i { animation: eq .5s steps(3) infinite alternate; }
-.player.on .eq i:nth-child(2) { animation-delay: .1s; } .player.on .eq i:nth-child(3) { animation-delay: .2s; } .player.on .eq i:nth-child(4) { animation-delay: .3s; }
-@keyframes eq { to { height: 22px; } }
-
 #term { position: fixed; inset: auto 16px 16px auto; width: min(560px, calc(100vw - 32px)); z-index: 50; }
 #term[hidden], #boot[hidden] { display: none; }
 #term .win__body { min-height: 0; background: var(--bg); padding: 10px 12px; }
@@ -25,4 +11,3 @@
 #boot pre { font: 24px/1.3 var(--font-body); width: min(640px, 90vw); }
 #boot small { display: block; margin-top: 12px; opacity: .6; }
 
-@media (max-width: 700px) { .dock { grid-template-columns: 1fr; } }
