@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>projetos — Pedro Silva</title>
+<meta name="description" content="Projetos de back-end: AspManager e Deconta." data-i18n-attr="content:projetos.meta">
+<link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/tokens.css">
+<link rel="stylesheet" href="../css/window.css">
+<link rel="stylesheet" href="../css/crt.css">
+</head>
+<body>
+<main class="page">
+  <section class="win crt">
+    <div class="win__title"><span>~/projetos</span><div class="win__btns" aria-hidden="true"><i></i><i></i><i></i></div></div>
+    <div class="win__body">
+      <div class="toolbar">
+        <a class="pill" href="../index.html" data-i18n="ui.back">&lt; voltar à sala</a>
+        <div class="tools"><button class="pill" type="button" data-action="theme" data-i18n="ui.theme">tema</button><button class="pill" type="button" data-action="lang" data-i18n="ui.lang">EN</button></div>
+      </div>
+      <h1 data-i18n="projetos.title">projetos</h1>
+      <article class="card">
+        <h3>AspManager — Academic Space Manager</h3>
+        <p data-i18n="proj.asp.d">API RESTful para gestão de espaços acadêmicos, modelada na arquitetura C4. Autenticação stateless com JWT, senhas com Bcrypt e documentação interativa com Swagger/OpenAPI.</p>
+        <ul class="tags"><li class="tag">Java</li><li class="tag">Spring Boot</li><li class="tag">Spring Security</li><li class="tag">JWT</li><li class="tag">Swagger</li></ul>
+        <p><a class="pill" href="https://github.com/SilvaOrdep" target="_blank" rel="noopener" data-todo data-i18n="proj.repo">repositório</a></p>
+      </article>
+      <article class="card">
+        <h3>Deconta — gestão financeira pessoal</h3>
+        <p data-i18n="proj.dec.d">API RESTful para transações, categorias, extratos, parcelamentos e faturas, com recálculo automático de saldo. Login via JWT e Google OAuth e relatórios exportáveis em PDF.</p>
+        <ul class="tags"><li class="tag">TypeScript</li><li class="tag">Node.js</li><li class="tag">Prisma</li><li class="tag">PostgreSQL</li><li class="tag">OAuth</li></ul>
+        <p><a class="pill" href="https://github.com/SilvaOrdep" target="_blank" rel="noopener" data-todo data-i18n="proj.repo">repositório</a></p>
+      </article>
+    </div>
+  </section>
+</main>
+<script type="module">import { initCore } from '../js/core.js'; initCore('../');</script>
+</body>
+</html>
