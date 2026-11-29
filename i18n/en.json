@@ -89,12 +89,12 @@
   "player.idle": "PRESS PLAY",
   "player.vol": "VOL",
   "player.err": "couldn't load here — open on YouTube",
-  "proj.repo.todo": "repository (profile)",
   "proj.hack": "3rd place · Codecon",
   "proj.api": "API repository",
   "proj.gw": "gateway repository",
   "proj.gw.d": "Reactive API Gateway for the ASPManager microservices architecture: centralizes routing, orchestration and JWT validation, with scripts to bring up the whole infrastructure through Docker Compose.",
   "proj.vagas.d": "Back-end of a job-openings system for university students to find their first job. REST API with Spring Web, JPA/Hibernate, Flyway versioned migrations and MapStruct.",
   "proj.syn.d": "Web app to manage tabular data and cards with high granularity, with spreadsheet import and export (CSV, XLS and XLSX). MVC, Service Layer, MapStruct DTOs and Factory/Strategy in the spreadsheet readers.",
-  "proj.desc.d": "Codecon hackathon, where we placed 3rd. Interactive landing page: you upload a fruit or vegetable, spend peeling tokens and the AI returns it peeled. Next.js front end and Python/FastAPI back end."
+  "proj.desc.d": "Codecon hackathon, where we placed 3rd. Interactive landing page: you upload a fruit or vegetable, spend peeling tokens and the AI returns it peeled. Next.js front end and Python/FastAPI back end.",
+  "proj.private": "private repository"
 }

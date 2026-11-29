@@ -89,12 +89,12 @@
   "player.idle": "APERTE PLAY",
   "player.vol": "VOL",
   "player.err": "não carregou aqui — abrir no YouTube",
-  "proj.repo.todo": "repositório (perfil)",
   "proj.hack": "3º lugar · Codecon",
   "proj.api": "repositório da API",
   "proj.gw": "repositório do gateway",
   "proj.gw.d": "API Gateway reativo da arquitetura de microsserviços do ASPManager: centraliza roteamento, orquestração e validação de tokens JWT, com scripts para subir toda a infraestrutura via Docker Compose.",
   "proj.vagas.d": "Back-end de um sistema de vagas para alunos de universidades encontrarem o primeiro emprego. API REST com Spring Web, JPA/Hibernate, migrations versionadas com Flyway e MapStruct.",
   "proj.syn.d": "Aplicação web para gerenciar dados tabulares e cartões com alta granularidade, com importação e exportação de planilhas (CSV, XLS e XLSX). MVC, Service Layer, DTOs com MapStruct e Factory/Strategy nos leitores de planilha.",
-  "proj.desc.d": "Hackathon da Codecon, onde ficamos em 3º lugar. Landing page interativa: você envia uma fruta ou legume, gasta tokens de descascamento e a IA devolve o alimento descascado. Front em Next.js e back em Python/FastAPI."
+  "proj.desc.d": "Hackathon da Codecon, onde ficamos em 3º lugar. Landing page interativa: você envia uma fruta ou legume, gasta tokens de descascamento e a IA devolve o alimento descascado. Front em Next.js e back em Python/FastAPI.",
+  "proj.private": "repositório privado"
 }

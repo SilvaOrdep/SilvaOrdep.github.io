@@ -69,3 +69,4 @@
 .pill img { margin-right: 8px; vertical-align: -5px; }
 .pill:has(img) { display: inline-flex; align-items: center; }
 .card .tags + p { margin-top: 12px; display: flex; gap: 8px; flex-wrap: wrap; }
+.pill[aria-disabled="true"] { cursor: not-allowed; opacity: .75; box-shadow: none; } .pill[aria-disabled="true"]:hover { background: var(--surface); color: var(--ink); transform: none; }
