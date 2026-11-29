@@ -83,5 +83,6 @@
   "contact.p": "Quer conversar sobre vaga, projeto ou só trocar ideia? Me chama.",
   "contato.title": "contato",
   "contato.meta": "Como falar comigo.",
-  "exp.now": "hoje"
+  "exp.now": "hoje",
+  "nf.msg": "$ cd /essa/pagina → arquivo ou diretório inexistente."
 }

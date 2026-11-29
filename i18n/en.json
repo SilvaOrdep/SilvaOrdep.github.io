@@ -83,5 +83,6 @@
   "contact.p": "Want to talk about a role, a project or just chat? Reach out.",
   "contato.title": "contact",
   "contato.meta": "How to reach me.",
-  "exp.now": "now"
+  "exp.now": "now",
+  "nf.msg": "$ cd /this/page → no such file or directory."
 }

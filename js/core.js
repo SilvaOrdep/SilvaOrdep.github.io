@@ -66,8 +66,9 @@ export async function initCore(base = '') {
   state.toggleTheme = () => setTheme(state.theme === 'dark' ? 'light' : 'dark');
   state.toggleLang = () => setLang(state.lang === 'pt' ? 'en' : 'pt');
 
-  setTheme(detectTheme(matchMedia('(prefers-color-scheme: dark)').matches, safeGet('pf-theme')));
-  await setLang(detectLang(navigator.language, safeGet('pf-lang')));
+  const q = new URLSearchParams(location.search); // ?theme=dark&lang=en (atalho para compartilhar/depurar)
+  setTheme(detectTheme(matchMedia('(prefers-color-scheme: dark)').matches, q.get('theme') || safeGet('pf-theme')));
+  await setLang(detectLang(navigator.language, q.get('lang') || safeGet('pf-lang')));
 
   document.querySelector('[data-action="theme"]')?.addEventListener('click', state.toggleTheme);
   document.querySelector('[data-action="lang"]')?.addEventListener('click', state.toggleLang);
