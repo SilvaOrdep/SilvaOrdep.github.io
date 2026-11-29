@@ -68,3 +68,4 @@
 .tag img, .pill img { width: 20px; height: 20px; image-rendering: pixelated; flex: none; }
 .pill img { margin-right: 8px; vertical-align: -5px; }
 .pill:has(img) { display: inline-flex; align-items: center; }
+.card .tags + p { margin-top: 12px; display: flex; gap: 8px; flex-wrap: wrap; }

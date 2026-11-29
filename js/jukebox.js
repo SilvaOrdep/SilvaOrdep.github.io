@@ -29,7 +29,7 @@ export function initJukebox(getT) {
     $('jb-err').hidden = true;
     document.querySelectorAll('#jb-list button').forEach((b, i) => b.classList.toggle('on', i === idx));
   };
-  const setPlaying = (p) => { playing = p; root.classList.toggle('on', p); $('jb-play').textContent = getT()(p ? 'player.pause' : 'player.play'); };
+  const setPlaying = (p) => { const changed = playing !== p; playing = p; if (changed) document.dispatchEvent(new CustomEvent('pf:music', { detail: { playing: p } })); root.classList.toggle('on', p); $('jb-play').textContent = getT()(p ? 'player.pause' : 'player.play'); };
   const tick = () => {
     if (!player?.getDuration) return;
     const d = player.getDuration(), c = player.getCurrentTime();

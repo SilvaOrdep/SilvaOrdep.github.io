@@ -2,6 +2,7 @@ import { initCore } from './core.js';
 import { initTerminal } from './terminal.js';
 import { initJukebox } from './jukebox.js';
 import { boot } from './boot.js';
+import { initSfx } from './sfx.js';
 
 const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
 let timer = null;
@@ -32,4 +33,5 @@ startSpeech(lines());
 document.addEventListener('pf:lang', () => startSpeech(lines()));
 initTerminal(() => state.t);
 initJukebox(() => state.t);
+initSfx();
 boot(() => state.t);

@@ -33,8 +33,9 @@ export function initTerminal(getT) {
   if (!box || !out || !form || !input) return { open() {}, close() {} };
 
   const print = (text) => { out.textContent += text + '\n'; out.scrollTop = out.scrollHeight; };
-  const open = () => { box.hidden = false; if (!out.textContent) print(getT()('term.hint')); input.focus(); };
-  const close = () => { box.hidden = true; };
+  const sfx = (k) => document.dispatchEvent(new CustomEvent('pf:sfx', { detail: k }));
+  const open = () => { sfx('open'); box.hidden = false; if (!out.textContent) print(getT()('term.hint')); input.focus(); };
+  const close = () => { if (!box.hidden) sfx('close'); box.hidden = true; };
 
   form.addEventListener('submit', (e) => {
     e.preventDefault();

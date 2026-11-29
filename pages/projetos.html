@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>projetos — Pedro Silva</title>
-<meta name="description" content="Projetos de back-end: AspManager e Deconta." data-i18n-attr="content:projetos.meta">
+<meta name="description" content="Projetos de back-end: ASPManager, Sistema de Vagas, SyncoTable, Descascador e Deconta." data-i18n-attr="content:projetos.meta">
 <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../css/tokens.css">
 <link rel="stylesheet" href="../css/window.css">
@@ -22,16 +22,40 @@
       </div>
       <h1 data-i18n="projetos.title">projetos</h1>
       <article class="card">
-        <h3>AspManager — Academic Space Manager</h3>
-        <p data-i18n="proj.asp.d">API RESTful para gestão de espaços acadêmicos, modelada na arquitetura C4. Autenticação stateless com JWT, senhas com Bcrypt e documentação interativa com Swagger/OpenAPI.</p>
-        <ul class="tags"><li class="tag"><img src="../img/logo/java.png" alt="" width="20" height="20">Java</li><li class="tag"><img src="../img/logo/spring.png" alt="" width="20" height="20">Spring Boot</li><li class="tag"><img src="../img/logo/spring.png" alt="" width="20" height="20">Spring Security</li><li class="tag">JWT</li><li class="tag"><img src="../img/logo/api.png" alt="" width="20" height="20">Swagger</li></ul>
-        <p><a class="pill" href="https://github.com/SilvaOrdep" target="_blank" rel="noopener" data-todo data-i18n="proj.repo">repositório</a></p>
+        <h3>ASPManager — Academic Space Manager</h3>
+        <p data-i18n="proj.asp.d">API REST de gestão de espaços acadêmicos de universidades: autenticação JWT, módulos por domínio (usuários, instituições, escolas, espaços, reservas e softwares), modelada na arquitetura C4 e documentada com Swagger/OpenAPI.</p>
+        <ul class="tags"><li class="tag"><img src="../img/logo/java.png" alt="" width="20" height="20">Java</li><li class="tag"><img src="../img/logo/spring.png" alt="" width="20" height="20">Spring Boot</li><li class="tag"><img src="../img/logo/spring.png" alt="" width="20" height="20">Spring Security</li><li class="tag">JWT</li><li class="tag"><img src="../img/logo/postgresql.png" alt="" width="20" height="20">PostgreSQL</li><li class="tag"><img src="../img/logo/docker.png" alt="" width="20" height="20">Docker</li></ul>
+        <p><a class="pill" href="https://github.com/SilvaOrdep/aspmanager-api" target="_blank" rel="noopener" data-i18n="proj.api">repositório</a> <a class="pill" href="https://github.com/SilvaOrdep/aspmanager-gateway" target="_blank" rel="noopener" data-i18n="proj.gw">repositório</a></p>
+      </article>
+      <article class="card">
+        <h3>ASPManager Gateway</h3>
+        <p data-i18n="proj.gw.d">API Gateway reativo da arquitetura de microsserviços do ASPManager: centraliza roteamento, orquestração e validação de tokens JWT, com scripts para subir toda a infraestrutura via Docker Compose.</p>
+        <ul class="tags"><li class="tag"><img src="../img/logo/java.png" alt="" width="20" height="20">Java</li><li class="tag"><img src="../img/logo/spring.png" alt="" width="20" height="20">Spring Boot</li><li class="tag">JWT</li><li class="tag"><img src="../img/logo/docker.png" alt="" width="20" height="20">Docker</li></ul>
+        <p><a class="pill" href="https://github.com/SilvaOrdep/aspmanager-gateway" target="_blank" rel="noopener" data-i18n="proj.repo">repositório</a></p>
+      </article>
+      <article class="card">
+        <h3>Sistema de Vagas — API</h3>
+        <p data-i18n="proj.vagas.d">Back-end de um sistema de vagas para alunos de universidades encontrarem o primeiro emprego. API REST com Spring Web, JPA/Hibernate, migrations versionadas com Flyway e MapStruct.</p>
+        <ul class="tags"><li class="tag"><img src="../img/logo/java.png" alt="" width="20" height="20">Java</li><li class="tag"><img src="../img/logo/spring.png" alt="" width="20" height="20">Spring Boot</li><li class="tag"><img src="../img/logo/postgresql.png" alt="" width="20" height="20">PostgreSQL</li><li class="tag">Flyway</li><li class="tag">Maven</li></ul>
+        <p><a class="pill" href="https://github.com/SilvaOrdep/vagas-api" target="_blank" rel="noopener" data-i18n="proj.repo">repositório</a></p>
+      </article>
+      <article class="card">
+        <h3>SyncoTable</h3>
+        <p data-i18n="proj.syn.d">Aplicação web para gerenciar dados tabulares e cartões com alta granularidade, com importação e exportação de planilhas (CSV, XLS e XLSX). MVC, Service Layer, DTOs com MapStruct e Factory/Strategy nos leitores de planilha.</p>
+        <ul class="tags"><li class="tag"><img src="../img/logo/java.png" alt="" width="20" height="20">Java</li><li class="tag"><img src="../img/logo/spring.png" alt="" width="20" height="20">Spring Boot</li><li class="tag">Thymeleaf</li><li class="tag"><img src="../img/logo/postgresql.png" alt="" width="20" height="20">PostgreSQL</li><li class="tag">Apache POI</li></ul>
+        <p><a class="pill" href="https://github.com/SilvaOrdep/SyncoTable" target="_blank" rel="noopener" data-i18n="proj.repo">repositório</a></p>
+      </article>
+      <article class="card">
+        <h3>Descascador <span class="tag" style="border-color:var(--accent);color:var(--accent);font-size:16px;font-family:var(--font-body);vertical-align:middle;margin-left:8px" data-i18n="proj.hack">3º lugar · Codecon</span></h3>
+        <p data-i18n="proj.desc.d">Hackathon da Codecon, onde ficamos em 3º lugar. Landing page interativa: você envia uma fruta ou legume, gasta tokens de descascamento e a IA devolve o alimento descascado. Front em Next.js e back em Python/FastAPI.</p>
+        <ul class="tags"><li class="tag"><img src="../img/logo/typescript.png" alt="" width="20" height="20">TypeScript</li><li class="tag">Next.js</li><li class="tag"><img src="../img/logo/css3.png" alt="" width="20" height="20">Tailwind CSS</li><li class="tag"><img src="../img/logo/python.png" alt="" width="20" height="20">Python (FastAPI)</li></ul>
+        <p><a class="pill" href="https://github.com/SilvaOrdep/descascador" target="_blank" rel="noopener" data-i18n="proj.repo">repositório</a></p>
       </article>
       <article class="card">
         <h3>Deconta — gestão financeira pessoal</h3>
-        <p data-i18n="proj.dec.d">API RESTful para transações, categorias, extratos, parcelamentos e faturas, com recálculo automático de saldo. Login via JWT e Google OAuth e relatórios exportáveis em PDF.</p>
+        <p data-i18n="proj.dec.d">API REST para transações, categorias, extratos, parcelamentos e faturas, com recálculo automático de saldo. Login via JWT e Google OAuth e relatórios exportáveis em PDF.</p>
         <ul class="tags"><li class="tag"><img src="../img/logo/typescript.png" alt="" width="20" height="20">TypeScript</li><li class="tag"><img src="../img/logo/node.png" alt="" width="20" height="20">Node.js</li><li class="tag"><img src="../img/logo/prisma.png" alt="" width="20" height="20">Prisma</li><li class="tag"><img src="../img/logo/postgresql.png" alt="" width="20" height="20">PostgreSQL</li><li class="tag">OAuth</li></ul>
-        <p><a class="pill" href="https://github.com/SilvaOrdep" target="_blank" rel="noopener" data-todo data-i18n="proj.repo">repositório</a></p>
+        <p><a class="pill" href="https://github.com/SilvaOrdep/" target="_blank" rel="noopener" data-todo data-i18n="proj.repo.todo">repositório</a></p>
       </article>
     </div>
   </section>
