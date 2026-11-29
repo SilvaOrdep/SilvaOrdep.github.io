@@ -10,6 +10,7 @@
 <link rel="stylesheet" href="css/window.css">
 <link rel="stylesheet" href="css/crt.css">
 <link rel="stylesheet" href="css/home.css">
+<link rel="stylesheet" href="css/terminal.css">
 </head>
 <body>
 <header class="top">
@@ -38,7 +39,32 @@
     <a class="obj" data-page="faixa"      href="pages/sobre.html"       style="left:77%; top:44%; width:16%"><img src="img/obj/faixa.svg"    alt=""><span data-i18n="nav.sobre">sobre</span></a>
     <a class="obj" data-page="pager"      href="pages/contato.html"     style="left:70%; top:72%; width:9%"><img src="img/obj/pager.svg"    alt=""><span data-i18n="nav.contato">contato</span></a>
   </div>
+
+  <section class="dock crt">
+    <article class="win">
+      <div class="win__title"><span data-i18n="updates.title">~/updates</span><div class="win__btns"><i></i><i></i><i></i></div></div>
+      <div class="win__body"><ul class="updates">
+        <li><time data-i18n="updates.d3">11/2026</time><span data-i18n="updates.3">Portfólio no ar</span></li>
+        <li><time data-i18n="updates.d1">09/2026</time><span data-i18n="updates.1">Zenvia PRO Certified</span></li>
+        <li><time data-i18n="updates.d2">07/2026</time><span data-i18n="updates.2">Estágio na Zenvia</span></li>
+      </ul></div>
+    </article>
+    <article class="win">
+      <div class="win__title"><span data-i18n="player.title">~/jukebox</span><div class="win__btns"><i></i><i></i><i></i></div></div>
+      <div class="win__body"><div class="player" id="player">
+        <div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <span data-i18n="player.track">faixa</span>
+        <button class="pill" id="play" type="button" data-i18n="player.play">▶ tocar</button>
+      </div></div>
+    </article>
+  </section>
 </main>
+
+<aside id="term" class="win" hidden aria-label="terminal">
+  <div class="win__title"><span>~/term</span><button class="x" data-close type="button" data-i18n="term.close" aria-label="fechar">fechar</button></div>
+  <div class="win__body"><pre id="term-out"></pre><form id="term-form"><label for="term-input">$</label><input id="term-input" autocomplete="off" spellcheck="false"></form></div>
+</aside>
+<div id="boot" hidden><div><pre></pre><small data-i18n="term.skip">clique para pular</small></div></div>
 
 <script type="module" src="js/home.js"></script>
 </body>
