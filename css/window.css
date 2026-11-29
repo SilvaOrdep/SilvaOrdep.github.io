@@ -1,0 +1,64 @@
+/* Janela retrô 4:3 (subpáginas). */
+.page { padding: 16px; display: flex; justify-content: center; }
+.win {
+  width: 100%; max-width: 860px;
+  background: var(--surface);
+  border: 3px solid var(--line);
+  box-shadow: 6px 6px 0 var(--line), 0 0 24px var(--glow);
+  position: relative;
+}
+.win::before { /* chanfro interno */
+  content: ""; position: absolute; inset: 3px; pointer-events: none;
+  border: 2px solid color-mix(in srgb, var(--surface) 70%, white);
+  border-right-color: color-mix(in srgb, var(--line) 35%, transparent);
+  border-bottom-color: color-mix(in srgb, var(--line) 35%, transparent);
+}
+.win__title {
+  display: flex; align-items: center; gap: 10px;
+  padding: 8px 10px;
+  background: linear-gradient(180deg, var(--title-from), var(--title-to));
+  color: var(--title-ink);
+  font-family: var(--font-head); font-size: 11px; text-transform: uppercase;
+}
+.win__title > span { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.win__btns { display: flex; gap: 4px; }
+.win__btns i { width: 14px; height: 14px; background: var(--surface); border: 2px solid var(--line); display: block; }
+.win__btns i:last-child { background: var(--accent); }
+.win__body { padding: 20px 22px 26px; position: relative; min-height: 420px; }
+
+.toolbar { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; justify-content: space-between; margin-bottom: 18px; }
+.toolbar .tools { display: flex; gap: 8px; }
+
+.card {
+  background: var(--bg); border: 2px solid var(--line); padding: 14px 16px; margin-bottom: 16px;
+  box-shadow: 4px 4px 0 color-mix(in srgb, var(--line) 40%, transparent);
+}
+.card h3 { color: var(--accent); }
+
+.pill {
+  display: inline-block; font-family: var(--font-head); font-size: 10px; text-decoration: none;
+  padding: 8px 10px; background: var(--surface); color: var(--ink); cursor: pointer;
+  border: 2px solid var(--line); box-shadow: 3px 3px 0 var(--line);
+}
+.pill:hover { background: var(--accent); color: #fff; transform: translate(-1px, -1px); }
+.pill[data-todo] { opacity: .6; }
+
+.tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 0; padding: 0; list-style: none; }
+.tag { font-size: 18px; padding: 0 8px; border: 2px solid var(--blue); color: var(--link); background: transparent; }
+:root[data-theme="dark"] .tag { border-color: var(--line); }
+
+/* Borda de papel rasgado (zigue-zague) */
+.torn {
+  --m: linear-gradient(#000 0 0) center/calc(100% - 12px) calc(100% - 12px) no-repeat,
+    conic-gradient(from 135deg at top, #0000, #000 1deg 89deg, #0000 90deg) 0 0/12px 6px space no-repeat,
+    conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 0 100%/12px 6px space no-repeat,
+    conic-gradient(from 45deg at left, #0000, #000 1deg 89deg, #0000 90deg) 0 0/6px 12px no-repeat space,
+    conic-gradient(from -135deg at right, #0000, #000 1deg 89deg, #0000 90deg) 100% 0/6px 12px no-repeat space;
+  -webkit-mask: var(--m); mask: var(--m);
+}
+
+@media (max-width: 700px) {
+  body { font-size: 20px; }
+  .page { padding: 8px; }
+  .win__body { padding: 14px 12px 20px; }
+}

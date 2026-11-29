@@ -1,0 +1,61 @@
+@font-face { font-family: "Press Start 2P"; src: url("../fonts/press-start-2p.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "VT323"; src: url("../fonts/vt323.woff2") format("woff2"); font-display: swap; }
+
+:root {
+  --blue: #0b4fbf;
+  --red: #ff3b1f;
+  --gray: #8d8d8d;
+  --paper: #efe9dc;
+  --ink: #0a1a3a;
+  --bg: #efe9dc;
+  --surface: #f8f4ea;
+  --line: #0a1a3a;
+  --accent: var(--red);
+  --link: var(--blue);
+  --title-from: #2c6bdc;
+  --title-to: #0b4fbf;
+  --title-ink: #f8f4ea;
+  --glow: transparent;
+  --font-head: "Press Start 2P", ui-monospace, monospace;
+  --font-body: "VT323", ui-monospace, monospace;
+  --grain: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .04  0 0 0 0 .1  0 0 0 0 .23  0 0 0 .09 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+
+:root[data-theme="dark"] {
+  --bg: #050b1f;
+  --surface: #0a1432;
+  --ink: #d9e4ff;
+  --line: #3b6cff;
+  --accent: #ff4a2e;
+  --link: #6fa0ff;
+  --title-from: #12307a;
+  --title-to: #081a4d;
+  --title-ink: #d9e4ff;
+  --glow: rgba(255, 74, 46, .55);
+  --grain: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .3  0 0 0 0 .5  0 0 0 0 1  0 0 0 .07 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { image-rendering: pixelated; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--bg) var(--grain);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 22px;
+  line-height: 1.25;
+}
+a { color: var(--link); text-underline-offset: 3px; }
+a:hover { color: var(--accent); }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+h1, h2, h3 { font-family: var(--font-head); font-weight: normal; line-height: 1.4; margin: 0 0 .6em; }
+h1 { font-size: 18px; } h2 { font-size: 14px; } h3 { font-size: 11px; }
+p { margin: 0 0 .8em; }
+img { max-width: 100%; height: auto; }
+
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

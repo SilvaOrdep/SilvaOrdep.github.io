@@ -1,0 +1,26 @@
+/* CRT: scanlines + aberração RGB. Aplicado por dentro da janela (.crt), nunca por cima do texto de forma ilegível. */
+.crt { position: relative; }
+.crt::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none; z-index: 5;
+  background:
+    repeating-linear-gradient(0deg, rgba(0,0,0,.07) 0 1px, transparent 1px 3px),
+    linear-gradient(90deg, rgba(255,0,0,.035), rgba(0,0,255,.035));
+  mix-blend-mode: multiply;
+}
+:root[data-theme="dark"] .crt::after { mix-blend-mode: screen; background:
+  repeating-linear-gradient(0deg, rgba(111,160,255,.06) 0 1px, transparent 1px 3px),
+  linear-gradient(90deg, rgba(255,74,46,.05), rgba(59,108,255,.05)); }
+.crt .win__body { text-shadow: .5px 0 rgba(255,59,31,.35), -.5px 0 rgba(11,79,191,.35); }
+
+@keyframes glitch {
+  0%, 100% { transform: translate(0); clip-path: inset(0); }
+  20% { transform: translate(-2px, 1px); clip-path: inset(10% 0 55% 0); }
+  40% { transform: translate(2px, -1px); clip-path: inset(60% 0 8% 0); }
+  60% { transform: translate(-1px, 0); clip-path: inset(30% 0 40% 0); }
+}
+.glitch { position: relative; }
+.glitch:hover > :first-child { filter: drop-shadow(2px 0 var(--red)) drop-shadow(-2px 0 var(--blue)); }
+.glitch:hover::after {
+  content: ""; position: absolute; inset: 0; background: inherit; mix-blend-mode: difference;
+  animation: glitch .35s steps(2) 2; pointer-events: none; opacity: .35;
+}
